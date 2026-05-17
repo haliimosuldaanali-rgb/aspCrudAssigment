@@ -1,0 +1,33 @@
+@page
+@model createModel
+
+<h2>Create order</h2>
+
+<form method="post">
+    <input type="text"
+           placeholder="Enter Customer Name"
+           class="form-control mb-2"
+           asp-for="CustomerName" />
+
+    <input type="text"
+           placeholder="Enter Product Name"
+           class="form-control mb-2"
+           asp-for="ProductName" />
+
+    <input type="number"
+           placeholder="Enter Quantity"
+           class="form-control mb-2"
+           asp-for="Quantity" />
+
+    <input type="text"
+           placeholder="Enter Price"
+           class="form-control mb-2"
+           asp-for="Price" />
+
+    <input type="date"
+           class="form-control mb-3"
+           asp-for="OrderDate" />
+
+ <button type="submit" class="btn btn-primary">save</button>
+
+</form>
